@@ -1,0 +1,72 @@
+name: Document correction or suggestion
+description: Report an error, request a clarification, or suggest new content for the document.
+title: "[Update]: "
+labels: ["needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve this document. Please fill in as much as you can.
+        Check the [existing issues](../issues) first in case it has already been reported.
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type of update
+      options:
+        - Error or typo
+        - Factual correction
+        - Clarification needed
+        - New content suggestion
+        - Formatting or accessibility
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Document version
+      description: The version or DOI you were reading (see the title page or Zenodo record).
+      placeholder: "e.g. v1.0 or 10.5281/zenodo.1234567"
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Section, page, or table
+      description: Where in the document does this apply?
+      placeholder: "e.g. Section 3.2, page 14, Table 3"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What needs to change?
+      description: Describe the problem or suggestion. Quote the existing text if helpful.
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested fix or wording
+      description: Optional, but very helpful if you have a proposed correction.
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Supporting sources or references
+      description: Links, citations, or data that back up your suggestion.
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this has not already been reported.
+          required: true
+        - label: I am happy for this feedback to be public and to be credited in the changelog.
+          required: true
