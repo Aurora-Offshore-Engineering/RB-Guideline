@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private or sensitive feedback
+    url: mailto:your-email@example.com
+    about: Email us if your feedback should not be posted publicly.
+  - name: Latest version on Zenodo
+    url: https://doi.org/10.5281/zenodo.XXXXXXX
+    about: Check the latest version (concept DOI) before reporting an issue.
